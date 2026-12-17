@@ -10,15 +10,15 @@
 - period: "2026"
   title: "AdSight: AI Assistant for Advertising Data Analytics"
   title_ko: "AdSight: AI 기반 광고 데이터 분석 어시스턴트"
-  summary: "An AI assistant for advertising analytics, integrating Lark data with interactive dashboards and LLM-based performance insights."
-  summary_ko: "Lark 데이터 연동을 기반으로 광고 성과 분석·시각화 및 LLM 기반 특이사항 해석 기능을 제공하는 AI 어시스턴트"
+  summary: "An AI assistant that connects Lark Sheets ad data to a dashboard and ChatGPT Work for performance comparison and AI-explained changes."
+  summary_ko: "Lark 시트 광고 데이터를 대시보드와 ChatGPT Work에 연결해 성과 비교와 변동 해석을 돕는 AI 어시스턴트"
   role:
-    - "Developed Lark API integration and interactive dashboards for advertising performance analysis."
-    - "Implemented rule-based change detection and LLM-based explanations of performance changes."
+    - "Built a FastAPI dashboard with Lark Sheets integration and AI-assisted column setup"
+    - "Implemented rule-based change detection with LLM explanations, plus an MCP plugin for ChatGPT Work"
   role_ko:
-    - "Lark API 기반 광고 데이터 연동 및 인터랙티브 성과 분석 대시보드 개발"
-    - "규칙 기반 성과 변동 탐지 및 LLM 기반 특이사항 해석 기능 구현"
-  tags: [Data Analytics, Data Visualization, Python, FastAPI, JavaScript, Lark REST API, LLM]
+    - "Lark 시트 연동 및 AI 컬럼 설정 기반 FastAPI 대시보드 개발"
+    - "규칙 기반 성과 변동 탐지·LLM 해석 및 ChatGPT Work용 MCP 플러그인 구현"
+  tags: [Data Analytics, Data Visualization, Python, FastAPI, JavaScript, Lark API, LLM, MCP]
   links:
     code: "https://github.com/janghyunnoh/AdSight"
 
