@@ -25,6 +25,7 @@
 
 % Configure page margins with geometry
 \usepackage{needspace}
+\usepackage{xltabular}
 \geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.5cm, footskip=.5cm}
 
 % Specify the location of the included fonts
@@ -226,6 +227,15 @@
 
 \begin{cventries}
 \cventry
+    {Published (Invited Paper, KSC 2025 Excellent Presentation)}
+    {Lightweight Analysis of Patient Phenotype Prediction Based on Single-Cell RNA-seq \newline Data Reduction Techniques}
+    {KIISE Transactions on \newline Computing Practices (KTCP)}
+    {Nov. 2026}
+    {
+      Y. Shin, \textbf{J. Noh}, and M. Oh
+    }
+\vspace{3.5mm}
+\cventry
     {Published}
     {Annotation-free phenotype prediction using knowledge-augmented clustering \newline from single-cell RNA sequencing data}
     {Briefings in Bioinformatics (BIB)}
@@ -419,7 +429,8 @@
 %-------------------------------------------------------------------------------
 \vspace{\acvSectionContentTopSkip}\vspace{-2.0mm}
 \setlength\tabcolsep{1ex}\setlength{\extrarowheight}{0pt}
-\noindent\begin{tabularx}{\textwidth}{l>{\raggedright\arraybackslash}X}
+\setlength{\LTpre}{2mm}\setlength{\LTpost}{0pt}
+\begin{xltabular}{\textwidth}{@{\hspace{\tabcolsep}}l>{\raggedright\arraybackslash}X@{\hspace{\tabcolsep}}}
   \skilltypestyle{\makebox[1.9cm][l]{2026}} & \leavevmode\skillsetstyle{AdSight: AI Assistant for Advertising Data Analysis} \\
   \skilltypestyle{\makebox[1.9cm][l]{2024 -- 2026}} & \leavevmode\skillsetstyle{CAR-Treg cell therapy for chronic inflammatory disease through an AI-based target discovery platform} \\
   \skilltypestyle{\makebox[1.9cm][l]{2024 -- 2026}} & \leavevmode\skillsetstyle{Genetic and physiological mechanisms of apple blossom dormancy release and flowering under climate change} \\
@@ -430,7 +441,7 @@
   \skilltypestyle{\makebox[1.9cm][l]{2023 -- 2024}} & \leavevmode\skillsetstyle{Clinical and genetic differences in hypertension-progression risk groups of hyperlipidemia patients (KoGES)} \\
   \skilltypestyle{\makebox[1.9cm][l]{2023}} & \leavevmode\skillsetstyle{CatchYou: composite sketch generation service based on witness descriptions} \\
   \skilltypestyle{\makebox[1.9cm][l]{2022}} & \leavevmode\skillsetstyle{Customs notice analysis and monitoring system for global supply-chain crises} \\
-\end{tabularx}\par
+\end{xltabular}\par
 
 %-------------------------------------------------------------------------------
 \vspace{1mm}\cvsection{Technical Skills}

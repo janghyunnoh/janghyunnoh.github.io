@@ -21,3 +21,14 @@
   impact: "(IF: 14.3, Q1 [Top 6.8%])"
   links:
     paper: "https://doi.org/10.1186/s13046-026-03745-z"
+
+- scope: domestic
+  title: "Lightweight Analysis of Patient Phenotype Prediction Based on Single-Cell RNA-seq Data Reduction Techniques"
+  title_ko: "scRNA-seq 데이터 축소 기법을 이용한 환자 표현형 예측의 연산 경량화 분석"
+  authors: "Y. Shin, J. Noh, and M. Oh"
+  venue: "KIISE Transactions on Computing Practices (KTCP)"
+  venue_ko: "정보과학회 컴퓨팅의 실제 논문지 (KTCP)"
+  award: "Invited Paper (KSC 2025 Excellent Presentation)"
+  award_ko: "KSC 2025 우수발표논문 초청"
+  links:
+    paper: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13044877"
